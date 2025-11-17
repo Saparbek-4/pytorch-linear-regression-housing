@@ -137,24 +137,6 @@ POST /predict
 }
 ```
 
----
-
-## 📊 Training Visuals
-
-The training notebook (`notebooks/training.ipynb`) includes visualizations:
-
-### Loss Curve
-Training loss progression over epochs showing model convergence.
-
-![Loss Curve](visuals/loss.png)
-
-### Predicted vs Actual Prices
-Scatter plot comparing model predictions against actual housing prices.
-
-![Predicted vs Actual](visuals/pred_vs_real.png)
-
----
-
 ## 🔧 Features
 
 | Feature | Description |
