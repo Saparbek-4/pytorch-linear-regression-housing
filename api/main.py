@@ -78,7 +78,8 @@ def predict_price(data: HouseData):
     prediction = predict(model, scaler, features)
 
     response = {
-        "predicted_price": f"{int(prediction * 10000)}$",
+        "predicted_price": int(prediction * 10000),
+        "currency": "USD",
         "model_version": MODEL_VERSION,
         "timestamp": datetime.now().isoformat()
     }
